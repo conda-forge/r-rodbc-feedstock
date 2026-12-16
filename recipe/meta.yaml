@@ -3,7 +3,7 @@
 
 package:
   name: r-rodbc
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 51643953d2924f87bb16cc054e43a954f6edb05b0bfb013476bade542ef90415
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
